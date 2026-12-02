@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-01T03:41:33.682653+00:00",
+    "last_run": "2026-12-02T11:40:53.587357+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1047,23 +1047,29 @@
     },
     {
       "sku": "EBAY-396967799234",
-      "ebay_item_id": "396967799234",
+      "ebay_item_id": "920209349366",
       "game_title": "Deus Ex: Human Revolution",
       "platform": "PS3",
       "condition": "used",
-      "current_title": "Deus Ex: Human Revolution - Sony PlayStation 3",
+      "current_title": "Deus Ex: Human Revolution - Sony PlayStation 3 PS3",
       "description_original": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Deus Ex: Human Revolution is a mature-rated shooter video game released in 2011 for the Sony PlayStation 3. It is part of the Deus Ex series published by Sony. The game explores themes of cybernetics and artificial intelligence, offering players a unique gameplay experience that combines action and role-playing elements. With a captivating storyline and immersive gameplay, Deus Ex: Human Revolution is a standout title in the world of video games.</p>",
-      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Deus Ex: Human Revolution is a mature-rated shooter video game released in 2011 for the Sony PlayStation 3. It is part of the Deus Ex series published by Sony. The game explores themes of cybernetics and artificial intelligence, offering players a unique gameplay experience that combines action and role-playing elements. With a captivating storyline and immersive gameplay, Deus Ex: Human Revolution is a standout title in the world of video games.</p>",
-      "price": 17.95,
+      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Deus Ex: Human Revolution is a mature-rated shooter video game released in 2011 for the Sony PlayStation 3. It is part of the Deus Ex series published by Sony. The game explores themes of cybernetics and artificial intelligence, offering players a unique gameplay experience that combines action and role-playing elements. With a captivating storyline and immersive gameplay, Deus Ex: Human Revolution is a standout title in the world of video games.</p>\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 17.77,
       "first_listed_date": "2025-08-16T23:38:36.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-02T11:40:53.587357+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 3 PS3:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-02T11:40:53.587357+00:00",
+          "title": "Deus Ex: Human Revolution - Sony PlayStation 3 PS3",
+          "price": 17.77
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 17.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
