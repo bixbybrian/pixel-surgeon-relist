@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-02T11:40:53.587357+00:00",
+    "last_run": "2026-12-03T15:44:47.701090+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -849,23 +849,29 @@
     },
     {
       "sku": "EBAY-397053857685",
-      "ebay_item_id": "397053857685",
+      "ebay_item_id": "920214292492",
       "game_title": "Trailblazers",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "Trailblazers - Sony PlayStation 4",
+      "current_title": "Trailblazers - Sony PlayStation 4 PS4",
       "description_original": "Trailblazers for Sony PlayStation is a car racing video game part of the Trailblazers series published by Sony. <br><br>With a PEGI 3 rating, players can enjoy the game in multiplayer mode, experiencing thrilling races and action-packed gameplay. The physical product includes a disc and has a release year of 2019, offering an immersive gaming experience for fans of racing and adventure genres.",
-      "description_current": "Trailblazers for Sony PlayStation is a car racing video game part of the Trailblazers series published by Sony. <br><br>With a PEGI 3 rating, players can enjoy the game in multiplayer mode, experiencing thrilling races and action-packed gameplay. The physical product includes a disc and has a release year of 2019, offering an immersive gaming experience for fans of racing and adventure genres.",
-      "price": 24.95,
+      "description_current": "Trailblazers for Sony PlayStation is a car racing video game part of the Trailblazers series published by Sony. <br><br>With a PEGI 3 rating, players can enjoy the game in multiplayer mode, experiencing thrilling races and action-packed gameplay. The physical product includes a disc and has a release year of 2019, offering an immersive gaming experience for fans of racing and adventure genres.\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 24.7,
       "first_listed_date": "2025-09-13T22:32:52.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-03T15:44:47.701090+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-03T15:44:47.701090+00:00",
+          "title": "Trailblazers - Sony PlayStation 4 PS4",
+          "price": 24.7
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 24.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
