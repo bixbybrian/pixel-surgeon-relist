@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-03T15:44:47.701090+00:00",
+    "last_run": "2026-12-04T21:25:54.678845+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1668,23 +1668,29 @@
     },
     {
       "sku": "EBAY-397633249938",
-      "ebay_item_id": "397633249938",
+      "ebay_item_id": "920219132069",
       "game_title": "Ghost Recon: Future Soldier",
       "platform": "PS3",
       "condition": "used",
-      "current_title": "Ghost Recon: Future Soldier - Sony PlayStation 3",
+      "current_title": "Ghost Recon: Future Soldier - Sony PlayStation 3 PS3",
       "description_original": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Ghost Recon: Future Soldier is a popular shooter video game published by Ubisoft for the Sony PlayStation 3 platform. With a mature rating, players can expect intense action and tactical gameplay as they take on various missions in the futuristic world of Ghost Recon. The game offers immersive storytelling, detailed graphics, and a range of weapons and vehicles to enhance the gaming experience. Perfect for fans of military shooter games, Ghost Recon: Future Soldier delivers an exciting and challenging adventure on the battlefield.&nbsp;</p>",
-      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Ghost Recon: Future Soldier is a popular shooter video game published by Ubisoft for the Sony PlayStation 3 platform. With a mature rating, players can expect intense action and tactical gameplay as they take on various missions in the futuristic world of Ghost Recon. The game offers immersive storytelling, detailed graphics, and a range of weapons and vehicles to enhance the gaming experience. Perfect for fans of military shooter games, Ghost Recon: Future Soldier delivers an exciting and challenging adventure on the battlefield.&nbsp;</p>",
-      "price": 18.95,
+      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Ghost Recon: Future Soldier is a popular shooter video game published by Ubisoft for the Sony PlayStation 3 platform. With a mature rating, players can expect intense action and tactical gameplay as they take on various missions in the futuristic world of Ghost Recon. The game offers immersive storytelling, detailed graphics, and a range of weapons and vehicles to enhance the gaming experience. Perfect for fans of military shooter games, Ghost Recon: Future Soldier delivers an exciting and challenging adventure on the battlefield.&nbsp;</p>\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 18.76,
       "first_listed_date": "2026-02-21T02:52:42.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-04T21:25:54.678845+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 3 PS3:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-04T21:25:54.678845+00:00",
+          "title": "Ghost Recon: Future Soldier - Sony PlayStation 3 PS3",
+          "price": 18.76
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 18.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
