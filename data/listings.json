@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-08T23:58:19.044326+00:00",
+    "last_run": "2026-12-10T03:59:28.681905+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -744,23 +744,29 @@
     },
     {
       "sku": "EBAY-397676889552",
-      "ebay_item_id": "397676889552",
+      "ebay_item_id": "920238431343",
       "game_title": "Shiny",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "Shiny - Sony PlayStation 4",
+      "current_title": "Shiny - Sony PlayStation 4 PS4",
       "description_original": "The Sony PlayStation 4 game, \"Shiny,\" is a puzzle-platformer action-adventure game published by Sodesco. The game is part of the \"Shiny\" video game series and is designed for all ages with an E-Everyone rating. With a release year of 2022, players can expect an exciting gaming experience filled with challenges, exploration, and adventure on the PlayStation 4 platform. The game's engaging gameplay and captivating storyline make it a must-have for any gaming enthusiast looking for a fresh and immersive experience.",
-      "description_current": "The Sony PlayStation 4 game, \"Shiny,\" is a puzzle-platformer action-adventure game published by Sodesco. The game is part of the \"Shiny\" video game series and is designed for all ages with an E-Everyone rating. With a release year of 2022, players can expect an exciting gaming experience filled with challenges, exploration, and adventure on the PlayStation 4 platform. The game's engaging gameplay and captivating storyline make it a must-have for any gaming enthusiast looking for a fresh and immersive experience.",
-      "price": 34.95,
+      "description_current": "The Sony PlayStation 4 game, \"Shiny,\" is a puzzle-platformer action-adventure game published by Sodesco. The game is part of the \"Shiny\" video game series and is designed for all ages with an E-Everyone rating. With a release year of 2022, players can expect an exciting gaming experience filled with challenges, exploration, and adventure on the PlayStation 4 platform. The game's engaging gameplay and captivating storyline make it a must-have for any gaming enthusiast looking for a fresh and immersive experience.\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 34.6,
       "first_listed_date": "2026-03-05T04:28:44.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-10T03:59:28.681905+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-10T03:59:28.681905+00:00",
+          "title": "Shiny - Sony PlayStation 4 PS4",
+          "price": 34.6
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 34.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
