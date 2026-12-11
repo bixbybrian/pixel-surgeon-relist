@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-10T03:59:28.681905+00:00",
+    "last_run": "2026-12-11T06:28:52.434832+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -771,23 +771,29 @@
     },
     {
       "sku": "EBAY-397676899928",
-      "ebay_item_id": "397676899928",
+      "ebay_item_id": "920242641154",
       "game_title": "Call of Duty: Modern Warfare 2",
       "platform": "PS3",
       "condition": "used",
-      "current_title": "Call of Duty: Modern Warfare 2 - Sony PlayStation 3",
+      "current_title": "Call of Duty: Modern Warfare 2 - Sony PlayStation 3 PS3",
       "description_original": "<p><strong>Call of Duty: Modern Warfare 2</strong> for <strong>Sony PlayStation 3 (PS3)</strong> is an award-winning first-person shooter from Activision. Featuring an action-packed campaign, fast-paced multiplayer, and the fan-favorite <strong>Special Ops (Spec Ops)</strong> co-op mode, this title delivers an intense and cinematic combat experience.</p><p>Battle across a variety of global locations using a wide selection of weapons, equipment, and tactical strategies. Whether you're revisiting a classic or adding to your PS3 collection, <em>Modern Warfare 2</em> remains one of the most iconic entries in the Call of Duty series.</p><p><strong>Features:</strong></p><ul><li><p>Platform: Sony PlayStation 3 (PS3)</p></li><li><p>Title: <em>Call of Duty: Modern Warfare 2</em></p></li><li><p>Genre: First-Person Shooter</p></li><li><p>Publisher: Activision</p></li><li><p>Rating: M (Mature)</p></li><li><p>Single-player campaign</p></li><li><p>Multiplayer and Spec Ops co-op modes</p></li></ul>",
-      "description_current": "<p><strong>Call of Duty: Modern Warfare 2</strong> for <strong>Sony PlayStation 3 (PS3)</strong> is an award-winning first-person shooter from Activision. Featuring an action-packed campaign, fast-paced multiplayer, and the fan-favorite <strong>Special Ops (Spec Ops)</strong> co-op mode, this title delivers an intense and cinematic combat experience.</p><p>Battle across a variety of global locations using a wide selection of weapons, equipment, and tactical strategies. Whether you're revisiting a classic or adding to your PS3 collection, <em>Modern Warfare 2</em> remains one of the most iconic entries in the Call of Duty series.</p><p><strong>Features:</strong></p><ul><li><p>Platform: Sony PlayStation 3 (PS3)</p></li><li><p>Title: <em>Call of Duty: Modern Warfare 2</em></p></li><li><p>Genre: First-Person Shooter</p></li><li><p>Publisher: Activision</p></li><li><p>Rating: M (Mature)</p></li><li><p>Single-player campaign</p></li><li><p>Multiplayer and Spec Ops co-op modes</p></li></ul>",
-      "price": 5.95,
+      "description_current": "<p><strong>Call of Duty: Modern Warfare 2</strong> for <strong>Sony PlayStation 3 (PS3)</strong> is an award-winning first-person shooter from Activision. Featuring an action-packed campaign, fast-paced multiplayer, and the fan-favorite <strong>Special Ops (Spec Ops)</strong> co-op mode, this title delivers an intense and cinematic combat experience.</p><p>Battle across a variety of global locations using a wide selection of weapons, equipment, and tactical strategies. Whether you're revisiting a classic or adding to your PS3 collection, <em>Modern Warfare 2</em> remains one of the most iconic entries in the Call of Duty series.</p><p><strong>Features:</strong></p><ul><li><p>Platform: Sony PlayStation 3 (PS3)</p></li><li><p>Title: <em>Call of Duty: Modern Warfare 2</em></p></li><li><p>Genre: First-Person Shooter</p></li><li><p>Publisher: Activision</p></li><li><p>Rating: M (Mature)</p></li><li><p>Single-player campaign</p></li><li><p>Multiplayer and Spec Ops co-op modes</p></li></ul>\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 5.89,
       "first_listed_date": "2026-03-05T04:31:29.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-11T06:28:52.434832+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 3 PS3:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-11T06:28:52.434832+00:00",
+          "title": "Call of Duty: Modern Warfare 2 - Sony PlayStation 3 PS3",
+          "price": 5.89
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 5.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
