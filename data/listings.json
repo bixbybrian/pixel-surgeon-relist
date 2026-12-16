@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-15T10:40:56.650275+00:00",
+    "last_run": "2026-12-16T06:24:40.308206+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1152,23 +1152,29 @@
     },
     {
       "sku": "EBAY-397723800343",
-      "ebay_item_id": "397723800343",
+      "ebay_item_id": "920260862976",
       "game_title": "Armello Special Edition",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "Armello Special Edition - Sony PlayStation 4",
+      "current_title": "Armello Special Edition - Sony PlayStation 4 PS4",
       "description_original": "The Armello Special Edition for Sony PlayStation 4 is a unique video game that combines elements of battle, role-playing, and action &amp; adventure. Published by SOEDESCO, this game is part of the Armello series and features a special edition release in 2019. With a PEGI 7 rating, players can enjoy the game in NTSC-U/C (US/Canada) region code. The game offers a special edition package with a manufacturer warranty of 3 years, making it a valuable addition to any gamer's collection.",
-      "description_current": "The Armello Special Edition for Sony PlayStation 4 is a unique video game that combines elements of battle, role-playing, and action &amp; adventure. Published by SOEDESCO, this game is part of the Armello series and features a special edition release in 2019. With a PEGI 7 rating, players can enjoy the game in NTSC-U/C (US/Canada) region code. The game offers a special edition package with a manufacturer warranty of 3 years, making it a valuable addition to any gamer's collection.",
-      "price": 22.95,
+      "description_current": "The Armello Special Edition for Sony PlayStation 4 is a unique video game that combines elements of battle, role-playing, and action &amp; adventure. Published by SOEDESCO, this game is part of the Armello series and features a special edition release in 2019. With a PEGI 7 rating, players can enjoy the game in NTSC-U/C (US/Canada) region code. The game offers a special edition package with a manufacturer warranty of 3 years, making it a valuable addition to any gamer's collection.\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 22.72,
       "first_listed_date": "2026-03-17T02:16:01.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-16T06:24:40.308206+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-16T06:24:40.308206+00:00",
+          "title": "Armello Special Edition - Sony PlayStation 4 PS4",
+          "price": 22.72
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 22.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
