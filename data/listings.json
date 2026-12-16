@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-16T06:24:40.308206+00:00",
+    "last_run": "2026-12-16T21:36:03.788766+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1179,23 +1179,29 @@
     },
     {
       "sku": "EBAY-397723805910",
-      "ebay_item_id": "397723805910",
+      "ebay_item_id": "920263105642",
       "game_title": "Darksiders Genesis",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "Darksiders Genesis - Sony PlayStation 4",
+      "current_title": "Darksiders Genesis - Sony PlayStation 4 PS4",
       "description_original": "\"Darksiders Genesis\" is a video game developed by THQ Nordic and published for the Sony PlayStation 4 in 2020. belonging to the action and adventure genre, the game offers multiplayer features and is rated T-Teen. Set in the Darksiders universe, players can immerse themselves in a war-torn world filled with intense combat and thrilling gameplay. With a manufacturer warranty of 3 years and an NTSC-U/C (US/Canada) region code, this game provides an exciting experience for fans of the Darksiders series and action-packed video games.",
-      "description_current": "\"Darksiders Genesis\" is a video game developed by THQ Nordic and published for the Sony PlayStation 4 in 2020. belonging to the action and adventure genre, the game offers multiplayer features and is rated T-Teen. Set in the Darksiders universe, players can immerse themselves in a war-torn world filled with intense combat and thrilling gameplay. With a manufacturer warranty of 3 years and an NTSC-U/C (US/Canada) region code, this game provides an exciting experience for fans of the Darksiders series and action-packed video games.",
-      "price": 19.95,
+      "description_current": "\"Darksiders Genesis\" is a video game developed by THQ Nordic and published for the Sony PlayStation 4 in 2020. belonging to the action and adventure genre, the game offers multiplayer features and is rated T-Teen. Set in the Darksiders universe, players can immerse themselves in a war-torn world filled with intense combat and thrilling gameplay. With a manufacturer warranty of 3 years and an NTSC-U/C (US/Canada) region code, this game provides an exciting experience for fans of the Darksiders series and action-packed video games.\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 19.75,
       "first_listed_date": "2026-03-17T02:16:58.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-16T21:36:03.788766+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-16T21:36:03.788766+00:00",
+          "title": "Darksiders Genesis - Sony PlayStation 4 PS4",
+          "price": 19.75
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 19.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
