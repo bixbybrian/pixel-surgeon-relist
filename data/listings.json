@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-16T21:36:03.788766+00:00",
+    "last_run": "2026-12-17T18:16:13.791175+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1206,23 +1206,29 @@
     },
     {
       "sku": "EBAY-397723810109",
-      "ebay_item_id": "397723810109",
+      "ebay_item_id": "920266232423",
       "game_title": "Disney Classic Games: Aladdin and The Lion King",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "Disney Classic Games: Aladdin and The Lion King - Sony PlayStation 4 PS4 ",
+      "current_title": "Disney Classic Games: Aladdin and The Lion King - Sony PlayStation 4 PS4",
       "description_original": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Disney Classic Games: Aladdin and The Lion King\" for PlayStation 4 is a video game collection featuring two beloved Disney classics, Aladdin and The Lion King. Published by U&amp;I ENT, the game is suitable for all ages with an E rating. <br><br>Players can enjoy nostalgic gameplay and experience the magic of these iconic Disney films on their Sony PlayStation 4 console. With a focus on the characters and themes from the beloved animated movies, this game is sure to delight fans of all ages.</p>",
-      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Disney Classic Games: Aladdin and The Lion King\" for PlayStation 4 is a video game collection featuring two beloved Disney classics, Aladdin and The Lion King. Published by U&amp;I ENT, the game is suitable for all ages with an E rating. <br><br>Players can enjoy nostalgic gameplay and experience the magic of these iconic Disney films on their Sony PlayStation 4 console. With a focus on the characters and themes from the beloved animated movies, this game is sure to delight fans of all ages.</p>",
-      "price": 19.95,
+      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Disney Classic Games: Aladdin and The Lion King\" for PlayStation 4 is a video game collection featuring two beloved Disney classics, Aladdin and The Lion King. Published by U&amp;I ENT, the game is suitable for all ages with an E rating. <br><br>Players can enjoy nostalgic gameplay and experience the magic of these iconic Disney films on their Sony PlayStation 4 console. With a focus on the characters and themes from the beloved animated movies, this game is sure to delight fans of all ages.</p>\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 19.75,
       "first_listed_date": "2026-03-17T02:17:51.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-17T18:16:13.791175+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-17T18:16:13.791175+00:00",
+          "title": "Disney Classic Games: Aladdin and The Lion King - Sony PlayStation 4 PS4",
+          "price": 19.75
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 19.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
