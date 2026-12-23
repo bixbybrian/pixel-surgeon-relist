@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-22T19:51:00.448164+00:00",
+    "last_run": "2026-12-23T19:30:36.524477+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1314,23 +1314,29 @@
     },
     {
       "sku": "EBAY-397723829436",
-      "ebay_item_id": "397723829436",
+      "ebay_item_id": "920286670077",
       "game_title": "Lost Judgment",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "Lost Judgment - Sony PlayStation 4",
+      "current_title": "Lost Judgment - Sony PlayStation 4 PS4",
       "description_original": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">\"Lost Judgment\" is a mature-rated video game published by Sega Games for the Sony PlayStation 4 platform. Players take on the role of detective protagonist Kaito as he delves into a gripping mystery in an alternate take on the lost judgment case from the original game. With its engaging storyline, immersive gameplay, and stylish visuals, \"Lost Judgment\" offers a compelling experience for fans of the mystery and detective genres.</p>",
-      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">\"Lost Judgment\" is a mature-rated video game published by Sega Games for the Sony PlayStation 4 platform. Players take on the role of detective protagonist Kaito as he delves into a gripping mystery in an alternate take on the lost judgment case from the original game. With its engaging storyline, immersive gameplay, and stylish visuals, \"Lost Judgment\" offers a compelling experience for fans of the mystery and detective genres.</p>",
-      "price": 29.95,
+      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">\"Lost Judgment\" is a mature-rated video game published by Sega Games for the Sony PlayStation 4 platform. Players take on the role of detective protagonist Kaito as he delves into a gripping mystery in an alternate take on the lost judgment case from the original game. With its engaging storyline, immersive gameplay, and stylish visuals, \"Lost Judgment\" offers a compelling experience for fans of the mystery and detective genres.</p>\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 29.65,
       "first_listed_date": "2026-03-17T02:22:04.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-23T19:30:36.524477+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-23T19:30:36.524477+00:00",
+          "title": "Lost Judgment - Sony PlayStation 4 PS4",
+          "price": 29.65
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 29.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
