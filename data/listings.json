@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-23T19:30:36.524477+00:00",
+    "last_run": "2026-12-24T19:27:18.455587+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1341,23 +1341,29 @@
     },
     {
       "sku": "EBAY-397723834349",
-      "ebay_item_id": "397723834349",
+      "ebay_item_id": "920289710686",
       "game_title": "Might And Magic: Clash Of Heros Definitive Edition",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "Might And Magic: Clash Of Heros Definitive Edition - Sony PlayStation 4",
+      "current_title": "Might And Magic: Clash Of Heros Definitive Edition - Sony PlayStation 4 PS4",
       "description_original": "Might and Magic: Clash of Heroes Definitive Edition for Sony PlayStation 4, sealed and brand new. <br><br>This role-playing game is part of the popular Might and Magic series and has a rating of E10+ (Everyone 10+). With a manufacturer warranty of 3 years, players can enjoy the immersive gameplay experience on their NTSC-U/C (US/Canada) region PlayStation console. Created by Sony and set in the United States, this game offers an exciting adventure for fans of the genre.",
-      "description_current": "Might and Magic: Clash of Heroes Definitive Edition for Sony PlayStation 4, sealed and brand new. <br><br>This role-playing game is part of the popular Might and Magic series and has a rating of E10+ (Everyone 10+). With a manufacturer warranty of 3 years, players can enjoy the immersive gameplay experience on their NTSC-U/C (US/Canada) region PlayStation console. Created by Sony and set in the United States, this game offers an exciting adventure for fans of the genre.",
-      "price": 34.95,
+      "description_current": "Might and Magic: Clash of Heroes Definitive Edition for Sony PlayStation 4, sealed and brand new. <br><br>This role-playing game is part of the popular Might and Magic series and has a rating of E10+ (Everyone 10+). With a manufacturer warranty of 3 years, players can enjoy the immersive gameplay experience on their NTSC-U/C (US/Canada) region PlayStation console. Created by Sony and set in the United States, this game offers an exciting adventure for fans of the genre.\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 34.6,
       "first_listed_date": "2026-03-17T02:23:01.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-24T19:27:18.455587+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-24T19:27:18.455587+00:00",
+          "title": "Might And Magic: Clash Of Heros Definitive Edition - Sony PlayStation 4 PS4",
+          "price": 34.6
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 34.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
