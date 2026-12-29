@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-28T23:16:28.365407+00:00",
+    "last_run": "2026-12-29T20:40:41.485137+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1420,23 +1420,29 @@
     },
     {
       "sku": "EBAY-397723866661",
-      "ebay_item_id": "397723866661",
+      "ebay_item_id": "920305820256",
       "game_title": "This is the Police 2",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "This is the Police 2 - Sony PlayStation 4",
+      "current_title": "This is the Police 2 - Sony PlayStation 4 PS4",
       "description_original": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">This is the Police 2 for PlayStation 4 is a UK import video game released in 2018. The game, with a PEGI 16 certificate, offers players the opportunity to take on the role of a police officer in a fast-paced action-packed environment. With English language options and a United Kingdom origin, this game is sure to provide an immersive gaming experience for players looking for thrilling gameplay on the PlayStation 4 platform.</p>",
-      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">This is the Police 2 for PlayStation 4 is a UK import video game released in 2018. The game, with a PEGI 16 certificate, offers players the opportunity to take on the role of a police officer in a fast-paced action-packed environment. With English language options and a United Kingdom origin, this game is sure to provide an immersive gaming experience for players looking for thrilling gameplay on the PlayStation 4 platform.</p>",
-      "price": 16.95,
+      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">This is the Police 2 for PlayStation 4 is a UK import video game released in 2018. The game, with a PEGI 16 certificate, offers players the opportunity to take on the role of a police officer in a fast-paced action-packed environment. With English language options and a United Kingdom origin, this game is sure to provide an immersive gaming experience for players looking for thrilling gameplay on the PlayStation 4 platform.</p>\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 16.78,
       "first_listed_date": "2026-03-17T02:28:35.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-29T20:40:41.485137+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-29T20:40:41.485137+00:00",
+          "title": "This is the Police 2 - Sony PlayStation 4 PS4",
+          "price": 16.78
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 16.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
