@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-29T20:40:41.485137+00:00",
+    "last_run": "2026-12-30T23:43:10.046417+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1447,23 +1447,29 @@
     },
     {
       "sku": "EBAY-397723873442",
-      "ebay_item_id": "397723873442",
+      "ebay_item_id": "920310178225",
       "game_title": "The Callisto Protocol: Standard Edition",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "The Callisto Protocol: Standard Edition - Sony PlayStation 4",
+      "current_title": "The Callisto Protocol: Standard Edition - Sony PlayStation 4 PS4",
       "description_original": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">The Callisto Protocol Standard Edition for Sony PlayStation 4 is an M-rated video game published by Solutions 2 Go. <br><br>Players can immerse themselves in a gripping sci-fi narrative and intense combat scenarios as they navigate through a futuristic world filled with dangers and challenges. With stunning graphics and engaging gameplay, this game offers a thrilling experience for gamers looking for a new adventure on their PlayStation 4 console.</p>",
-      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">The Callisto Protocol Standard Edition for Sony PlayStation 4 is an M-rated video game published by Solutions 2 Go. <br><br>Players can immerse themselves in a gripping sci-fi narrative and intense combat scenarios as they navigate through a futuristic world filled with dangers and challenges. With stunning graphics and engaging gameplay, this game offers a thrilling experience for gamers looking for a new adventure on their PlayStation 4 console.</p>",
-      "price": 19.95,
+      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">The Callisto Protocol Standard Edition for Sony PlayStation 4 is an M-rated video game published by Solutions 2 Go. <br><br>Players can immerse themselves in a gripping sci-fi narrative and intense combat scenarios as they navigate through a futuristic world filled with dangers and challenges. With stunning graphics and engaging gameplay, this game offers a thrilling experience for gamers looking for a new adventure on their PlayStation 4 console.</p>\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 19.75,
       "first_listed_date": "2026-03-17T02:29:30.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-30T23:43:10.046417+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:normal",
+      "refresh_history": [
+        {
+          "date": "2026-12-30T23:43:10.046417+00:00",
+          "title": "The Callisto Protocol: Standard Edition - Sony PlayStation 4 PS4",
+          "price": 19.75
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 19.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
