@@ -2,7 +2,7 @@
   "config": {
     "age_threshold_days": 30,
     "weekly_refresh_cap": 10,
-    "last_run": "2026-12-30T23:43:10.046417+00:00",
+    "last_run": "2026-12-31T20:27:34.207080+00:00",
     "note": "Real synced listings from the pixel-surgeon-game-lab eBay account (production), synced 2026-10-24. 83 non-game listings (DVDs, vinyl, trading cards, collectibles, accessories) were excluded entirely - see project doc / README for details."
   },
   "listings": [
@@ -1474,23 +1474,29 @@
     },
     {
       "sku": "EBAY-397723879756",
-      "ebay_item_id": "397723879756",
+      "ebay_item_id": "920313286377",
       "game_title": "Rogue Stormers",
       "platform": "PS4",
       "condition": "used",
-      "current_title": "Rogue Stormers - Sony PlayStation 4 PS4",
+      "current_title": "ROGUE STORMERS - SONY PLAYSTATION 4 PS4",
       "description_original": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Rogue Stormers is a fantasy action-adventure game released in 2016 for the Sony PlayStation 4. Published by Spellbound Entertainment, the game follows the story of a team of rogue mercenaries fighting against a powerful empire. Players can expect an engaging storyline, immersive gameplay, and stunning visuals as they embark on a thrilling adventure filled with action, exploration, and magic. <br><br>With a Teen rating, Rogue Stormers offers an exciting and immersive gaming experience for fans of the fantasy genre.</p>",
-      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Rogue Stormers is a fantasy action-adventure game released in 2016 for the Sony PlayStation 4. Published by Spellbound Entertainment, the game follows the story of a team of rogue mercenaries fighting against a powerful empire. Players can expect an engaging storyline, immersive gameplay, and stunning visuals as they embark on a thrilling adventure filled with action, exploration, and magic. <br><br>With a Teen rating, Rogue Stormers offers an exciting and immersive gaming experience for fans of the fantasy genre.</p>",
-      "price": 24.95,
+      "description_current": "<p dir=\"ltr\" style=\"margin-top:0; margin-bottom:0;\">Rogue Stormers is a fantasy action-adventure game released in 2016 for the Sony PlayStation 4. Published by Spellbound Entertainment, the game follows the story of a team of rogue mercenaries fighting against a powerful empire. Players can expect an engaging storyline, immersive gameplay, and stunning visuals as they embark on a thrilling adventure filled with action, exploration, and magic. <br><br>With a Teen rating, Rogue Stormers offers an exciting and immersive gaming experience for fans of the fantasy genre.</p>\n<p>Shipped with extra care and carefully packaged.</p>",
+      "price": 24.7,
       "first_listed_date": "2026-03-17T02:30:50.000Z",
-      "last_refreshed_date": null,
-      "refresh_count": 0,
-      "last_title_variant_key": null,
-      "refresh_history": [],
+      "last_refreshed_date": "2026-12-31T20:27:34.207080+00:00",
+      "refresh_count": 1,
+      "last_title_variant_key": "tags:Sony PlayStation 4 PS4:-:upper",
+      "refresh_history": [
+        {
+          "date": "2026-12-31T20:27:34.207080+00:00",
+          "title": "ROGUE STORMERS - SONY PLAYSTATION 4 PS4",
+          "price": 24.7
+        }
+      ],
       "publisher": null,
       "release_year": null,
       "original_price": 24.95,
-      "last_description_variant": null,
+      "last_description_variant": "Shipped with extra care and carefully packaged.",
       "needs_review": false
     },
     {
